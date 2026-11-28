@@ -11,6 +11,7 @@ Privacy policies for our apps on Google Play and the App Store.
 | 麻雀道場（MahjongDojo） | Google AdMob（バナー広告・選んだときだけのリワード インタースティシャル広告 / banner ads and opt-in rewarded interstitial ads） | [日本語・English](mahjongdojo/) |
 | VELVET TRIGGER | Google AdMob（バナー広告・補給のリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for supplies） | [日本語・English](velvettrigger/) |
 | Kokoa's Prime Drops | Google AdMob（バナー広告・ボムがもらえるリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for bombs）。Windows 版はなし / None on Windows | [日本語・English](primedrops/) |
+| Capital Wars | Google AdMob（バナー広告・特典がもらえるリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for in-game rewards） | [日本語・English](capitalwars/) |
 
 いずれのアプリにも、現在アプリ内課金（有料の販売）はありません。 / None of the apps currently offers in-app purchases.
 
