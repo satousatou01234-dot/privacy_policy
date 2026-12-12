@@ -12,6 +12,7 @@ Privacy policies for our apps on Google Play and the App Store.
 | VELVET TRIGGER | Google AdMob（バナー広告・補給のリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for supplies） | [日本語・English](velvettrigger/) |
 | Kokoa's Prime Drops | Google AdMob（バナー広告・ボムがもらえるリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for bombs）。Windows 版はなし / None on Windows | [日本語・English](primedrops/) |
 | Capital Wars | Google AdMob（バナー広告・特典がもらえるリワード インタースティシャル広告〔選んだときだけ〕 / banner ads and opt-in rewarded interstitial ads for in-game rewards） | [日本語・English](capitalwars/) |
+| Scrap Ignition | Google AdMob（バナー広告・回復や復活などの特典がもらえるリワード インタースティシャル広告〔案内の画面で断れる〕 / banner ads and rewarded interstitial ads for in-game rewards such as healing or reviving, which you can decline on the offer screen） | [日本語・English](scrapignition/) |
 
 いずれのアプリにも、現在アプリ内課金（有料の販売）はありません。 / None of the apps currently offers in-app purchases.
 

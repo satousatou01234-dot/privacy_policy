@@ -4,7 +4,7 @@
 GitHub Pages で公開し、各ストアのプライバシーポリシー URL 欄とアプリ内のリンクに設定します。
 
 > 法的助言ではありません。公開前に、必要に応じて専門家の確認を受けてください。
-> 各ポリシーは 2026年11月7日時点の各リポジトリのコード（依存パッケージ・AndroidManifest・Info.plist・ソース）を確認して書いています。SimpleToDoMAX2 は、2026年11月13日に、広告（AdMob）・トラッキングの確認（ATT）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました。英語道場は、2026年11月14日に、アプリ内課金（広告の非表示）・広告の内容の区分（G）・EEA などの利用者向けの記載に合わせて更新し、特定商取引法に基づく表記を追加しました。麻雀道場は、2026年11月14日に、広告（AdMob のバナー・インタースティシャル・リワード広告。ATT なし）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました。Kokoa's Prime Drops は、2026年11月14日に、prime_drop リポジトリの v0.5（バナー広告、ボムがもらえるリワード インタースティシャル広告、広告の非表示のアプリ内課金、設定の保存）に合わせて更新し、特定商取引法に基づく表記を追加しました。VELVET TRIGGER は、2026年11月14日に、広告（AdMob。補給のリワード広告を含む）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました（windage_sniper リポジトリの v0.7.0。同リポジトリの `docs/PRIVACY_POLICY.md` と同じ内容）。 2026年11月17日に、全アプリのアプリ内課金（広告の非表示・200 円）の販売を一旦取りやめ、広告の種類をバナー広告（と、利用者が選んだときだけのリワード インタースティシャル広告）に限ったことに合わせて全ページを改定し、特定商取引法に基づく表記のページを削除しました（販売を再開するときは、各ポリシーの課金の条と表記のページを Git の履歴から戻します）。 Capital Wars は、2026年11月28日に、capital_wars リポジトリ（`app/`）の v0.7.0 のコードを確認して新しく作りました（バナー広告と、利用者が選んだときだけのリワード インタースティシャル広告。アプリ内課金なし）。
+> 各ポリシーは 2026年11月7日時点の各リポジトリのコード（依存パッケージ・AndroidManifest・Info.plist・ソース）を確認して書いています。SimpleToDoMAX2 は、2026年11月13日に、広告（AdMob）・トラッキングの確認（ATT）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました。英語道場は、2026年11月14日に、アプリ内課金（広告の非表示）・広告の内容の区分（G）・EEA などの利用者向けの記載に合わせて更新し、特定商取引法に基づく表記を追加しました。麻雀道場は、2026年11月14日に、広告（AdMob のバナー・インタースティシャル・リワード広告。ATT なし）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました。Kokoa's Prime Drops は、2026年11月14日に、prime_drop リポジトリの v0.5（バナー広告、ボムがもらえるリワード インタースティシャル広告、広告の非表示のアプリ内課金、設定の保存）に合わせて更新し、特定商取引法に基づく表記を追加しました。VELVET TRIGGER は、2026年11月14日に、広告（AdMob。補給のリワード広告を含む）・アプリ内課金（広告の非表示）に合わせて更新し、特定商取引法に基づく表記を追加しました（windage_sniper リポジトリの v0.7.0。同リポジトリの `docs/PRIVACY_POLICY.md` と同じ内容）。 2026年11月17日に、全アプリのアプリ内課金（広告の非表示・200 円）の販売を一旦取りやめ、広告の種類をバナー広告（と、利用者が選んだときだけのリワード インタースティシャル広告）に限ったことに合わせて全ページを改定し、特定商取引法に基づく表記のページを削除しました（販売を再開するときは、各ポリシーの課金の条と表記のページを Git の履歴から戻します）。 Capital Wars は、2026年11月28日に、capital_wars リポジトリ（`app/`）の v0.7.0 のコードを確認して新しく作りました（バナー広告と、利用者が選んだときだけのリワード インタースティシャル広告。アプリ内課金なし）。 Scrap Ignition は、2026年12月13日に、scrapignition リポジトリの main（3115313、バージョン 0.1.0）のコードを確認して新しく作りました（アジトのバナー広告と、案内の画面で断れるリワード インタースティシャル広告〔セーフエリアの回復・倒れたときの復活・帰還時の応急パッチ〕。アプリ内課金なし）。
 
 ## 1. 構成と公開 URL
 
@@ -18,6 +18,7 @@ GitHub Pages で公開し、各ストアのプライバシーポリシー URL �
 | VELVET TRIGGER | `velvettrigger/index.md` | `…/privacy_policy/velvettrigger/` | windage_sniper | `com.kokoapps.velvettrigger` |
 | Kokoa's Prime Drops | `primedrops/index.md` | `…/privacy_policy/primedrops/` | prime_drop | `com.kokoapps.primedrops` |
 | Capital Wars | `capitalwars/index.md` | `…/privacy_policy/capitalwars/` | capital_wars（`app/`） | `com.kokoapps.capitalwars` |
+| Scrap Ignition | `scrapignition/index.md` | `…/privacy_policy/scrapignition/` | scrapignition | `com.kokoapps.scrapignition` |
 
 アプリ ID は Android の applicationId と iOS のバンドル ID（2026年11月17日に全アプリで `com.kokoapps.<アプリ>` にそろえた）。
 
@@ -38,7 +39,7 @@ grep -rn -e '【' -e '\[Operator' -e '\[Contact' --include=*.md .
 
 ## 2. アプリごとの調査結果
 
-2026年11月17日時点（Capital Wars は2026年11月28日時点）。どのアプリもアプリ内課金のライブラリ（in_app_purchase）を外したため、`com.android.vending.BILLING` の権限はありません（Google Play の「アプリ内購入あり」の表示も出ません）。
+2026年11月17日時点（Capital Wars は2026年11月28日時点、Scrap Ignition は2026年12月13日時点）。どのアプリもアプリ内課金のライブラリ（in_app_purchase）を外したため、`com.android.vending.BILLING` の権限はありません（Google Play の「アプリ内購入あり」の表示も出ません）。
 
 | アプリ | 通信 | 広告・解析 SDK | 主な権限・機能 | 端末内の保存 |
 |---|---|---|---|---|
@@ -49,6 +50,7 @@ grep -rn -e '【' -e '\[Operator' -e '\[Contact' --include=*.md .
 | VELVET TRIGGER | あり（AdMob） | google_mobile_ads（UMP 同意、ATT なし、広告レーティング T、**ミッション選択のバナー広告と、補給の画面で利用者が選んだときだけのリワード インタースティシャル広告**） | INTERNET・ACCESS_NETWORK_STATE・AD_ID・ACCESS_ADSERVICES_AD_ID／ATTRIBUTION／TOPICS・WAKE_LOCK・FOREGROUND_SERVICE（広告 SDK が追加）、モーションセンサー、TTS、画面点灯維持・振動 | SharedPreferences（補給を受け取った回数を含む） |
 | Kokoa's Prime Drops | Android 版はあり（AdMob）。Windows 版はなし | google_mobile_ads（UMP 同意、ATT なし〔iOS 版なし〕、広告レーティング G、**バナー広告と、ボムがもらえるリワード インタースティシャル広告**〔案内の画面で断れる〕） | INTERNET・ACCESS_NETWORK_STATE・AD_ID・ACCESS_ADSERVICES_AD_ID／ATTRIBUTION／TOPICS・WAKE_LOCK・FOREGROUND_SERVICE（広告 SDK が追加）、振動 | SharedPreferences（音量・言語）。得点は保存しない |
 | Capital Wars | Android 版はあり（AdMob）。Windows・ブラウザ版は配信しない（広告はテスト表示で、通信しない） | google_mobile_ads（UMP 同意、ATT なし〔iOS 版は未配信〕、広告レーティング T、**タイトル・ロビー・結果の画面のバナー広告と、利用者が選んだときだけのリワード インタースティシャル広告**〔出所カード・ハプニングカード・空き地の先約の特典。案内の画面で断れる〕。プレイ中の全画面広告なし） | INTERNET・ACCESS_NETWORK_STATE・AD_ID・ACCESS_ADSERVICES_AD_ID／ATTRIBUTION／TOPICS・WAKE_LOCK・FOREGROUND_SERVICE（広告 SDK が追加）。設定画面のポリシーのリンクは url_launcher で端末のブラウザーを開く | SharedPreferences（途中の試合〔プレイヤーの名前を含む〕・設定・不具合の記録 30 件）。送信しない |
+| Scrap Ignition | Android 版はあり（AdMob）。Windows・ブラウザ版は動作確認用で配信しない（広告なし）。iOS 版は未配信 | google_mobile_ads（UMP 同意、ATT なし、**広告レーティングの上限はコードで指定していない**〔AdMob の管理画面の設定に従う〕、**アジトの画面のバナー広告と、案内の画面で断れるリワード インタースティシャル広告**〔セーフエリアでのハート全回復・倒れたときのその場の復活〔どちらも選んだときだけ、1 出撃 1 回まで〕・帰還時の応急パッチ〔帰還 3 回に 1 回まで、起動中は 5 分以上あけて。「見ない」で断れ、押さなければ 5 秒後に始まる〕〕。出撃中のバナーと、案内なしの全画面広告はなし） | INTERNET（アプリ）、ACCESS_NETWORK_STATE・AD_ID・ACCESS_ADSERVICES_AD_ID／ATTRIBUTION／TOPICS・WAKE_LOCK・FOREGROUND_SERVICE（広告 SDK が追加）、振動（HapticFeedback。権限なし）。BGM・効果音は同梱（audioplayers）。**アプリ内にポリシーへのリンクはまだない**（url_launcher なし） | SharedPreferences（進行状況・出撃の途中セーブ・設定。設定画面の「セーブデータを消す」で進行状況と途中セーブを消せる）。送信しない |
 
 麻雀道場の WPF 版（Windows、Gemini・OpenAI・Claude の API を利用）は Android / Apple 向けではないため対象外です。Microsoft Store 等で配信する場合は、API キーの保存と各 AI 事業者への送信を記載した別のポリシーが必要です。
 
@@ -67,6 +69,7 @@ grep -rn -e '【' -e '\[Operator' -e '\[Contact' --include=*.md .
 | VELVET TRIGGER | **収集する・共有する（広告 SDK）** | 英語道場と同じ（広告 SDK の分。補給のリワード インタースティシャル広告も同じ SDK） |
 | Kokoa's Prime Drops | **収集する・共有する（広告 SDK）** | 英語道場と同じ（広告 SDK の分）。リワード インタースティシャル広告で渡すのはゲーム内のボムだけ |
 | Capital Wars | **収集する・共有する（広告 SDK）** | 英語道場と同じ（広告 SDK の分。リワード インタースティシャル広告も同じ SDK）。途中の試合（プレイヤーの名前を含む）・設定・不具合の記録は端末内だけで、送信しない。特典はゲーム内のカード・空き地の先約だけ |
+| Scrap Ignition | **収集する・共有する（広告 SDK）** | 英語道場と同じ（広告 SDK の分。リワード インタースティシャル広告も同じ SDK）。進行状況・途中セーブ・設定は端末内だけで、送信しない。特典はゲーム内のハートの回復・復活・応急パッチだけ |
 
 あわせて: 全アプリとも「広告」の宣言で「はい（広告を含む）」、広告 ID の使用宣言で「広告・マーケティング」を選ぶ。アプリ内アイテムは作らない（コンテンツのレーティングの質問票の「デジタル商品の購入」は「いいえ」）。
 ターゲット年齢は 13 歳以上（Kokoa's Prime Drops を子ども向けに含める場合はファミリー ポリシーへの対応が必要。広告を入れたので、ファミリー向けの認定を受けた広告 SDK の設定〔子ども向けとして扱う指定など〕とポリシーの書き直しが要る。今は広告レーティングを G に制限しているだけ）。
@@ -82,9 +85,10 @@ grep -rn -e '【' -e '\[Operator' -e '\[Contact' --include=*.md .
 | VELVET TRIGGER | 「データを収集する」。**トラッキングに使用されるデータ：なし**（ATT を求めず IDFA を使わないため）。収集するデータと用途は英語道場と同じ（位置情報〔おおよその場所〕、識別子〔デバイス ID〕、使用状況データ〔製品の操作・広告データ〕、診断）。※ Google の「Google Mobile Ads SDK のデータ開示」ページで最新の内容を確認すること |
 | Kokoa's Prime Drops | iOS 版は未提供（広告は Android 版だけに実装）。iOS で配信する場合は、SimpleToDoMAX2 と同様の申告とポリシーの追記が必要 |
 | Capital Wars | iOS 版は未提供（AdMob に iOS アプリをまだ登録していない）。iOS で配信する場合は、麻雀道場と同様の申告と、ポリシーの「対象」・第3条（ATT を求めないこと）・第5条（iOS では IDFA を使わないこと。アプリセット ID とプライバシー サンドボックスは Android だけと明記）・第6条（「iOS」の項目を足し、広告 ID の説明を Android に限る）の追記が必要（日本語・英語とも。麻雀道場のページを参照） |
+| Scrap Ignition | iOS 版は未提供（iOS の広告ユニットがまだなく、リリースビルドでもテスト用の ID）。iOS で配信する場合は、Capital Wars と同じく、ポリシーの「対象」・ATT を求めないこと・IDFA を使わないことの追記と、麻雀道場と同様の申告が必要 |
 
 ## 4. アプリ側でやること（参考）
 
-- 各アプリの設定画面などに、該当ページへのリンクを置く（両ストアとも、アプリ内からポリシーを見られることを求めています）。SimpleToDoMAX2 は、設定画面からプライバシーポリシーにリンク済み（dev リポジトリの `lib/config/release_config.dart`）。英語道場も、設定画面からリンク済み（EigoDojo リポジトリの `lib/core/app_info.dart`）。麻雀道場は、「このソフトについて」と設定 → データからプライバシーポリシーにリンク済み（MahjongDojo リポジトリの `flutter_app/lib/ui/privacy.dart`。日本語以外の表示では `#english` を開く）。WBS Planner も、設定画面の「アプリ情報」からプライバシーポリシーにリンク済み（WBSmaker リポジトリ。日本語以外の表示では `#english` を開く）。Capital Wars も、設定画面の「プライバシーポリシー」の欄（「広告」の欄の下）からリンク済み（capital_wars リポジトリの `app/lib/presentation/links.dart`。英語の表示では `#english` を開く）。
+- 各アプリの設定画面などに、該当ページへのリンクを置く（両ストアとも、アプリ内からポリシーを見られることを求めています）。SimpleToDoMAX2 は、設定画面からプライバシーポリシーにリンク済み（dev リポジトリの `lib/config/release_config.dart`）。英語道場も、設定画面からリンク済み（EigoDojo リポジトリの `lib/core/app_info.dart`）。麻雀道場は、「このソフトについて」と設定 → データからプライバシーポリシーにリンク済み（MahjongDojo リポジトリの `flutter_app/lib/ui/privacy.dart`。日本語以外の表示では `#english` を開く）。WBS Planner も、設定画面の「アプリ情報」からプライバシーポリシーにリンク済み（WBSmaker リポジトリ。日本語以外の表示では `#english` を開く）。Capital Wars も、設定画面の「プライバシーポリシー」の欄（「広告」の欄の下）からリンク済み（capital_wars リポジトリの `app/lib/presentation/links.dart`。英語の表示では `#english` を開く）。Scrap Ignition は、**まだアプリ内にリンクがない**（2026年12月13日時点。設定画面に入口を足すこと）。
 - 英語道場は `assets/legal/privacy_policy_<言語>.txt`（アプリ内表示、11言語）にも同じ内容があります（2026年11月17日に本リポジトリの `eigodojo/index.md` とそろえました）。ポリシーを変えるときは、両方を同じ内容にしてください。
 - 広告・クラッシュ収集・クラウド同期などを追加したら、ポリシーとストア申告を必ず更新する。
