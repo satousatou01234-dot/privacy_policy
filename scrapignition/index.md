@@ -11,7 +11,7 @@
 
 ## 1. 基本方針
 
-本アプリには利用者登録・ログインの機能はなく、運営者のサーバーもありません。ひとりで遊ぶゲームで、ゲームの内容は端末の中だけで扱います。運営者がゲームの内容を収集することはありません。ただし、広告を表示するため Google LLC の広告サービス「Google AdMob」を利用しており、これにより一部の情報が Google に送信されます（第5条）。表示する広告は、バナー広告と、見るかどうかを選べるリワード インタースティシャル広告（特典がもらえる広告）の 2 種類だけです（第4条）。本アプリにアプリ内課金（有料の販売）はありません。アクセス解析・クラッシュ収集のサービスは使用していません。
+本アプリには利用者登録・ログインの機能はなく、運営者のサーバーもありません。ひとりで遊ぶゲームで、ゲームの内容は端末の中だけで扱います。運営者がゲームの内容を収集することはありません。ただし、広告を表示するため Google LLC の広告サービス「Google AdMob」を利用しており、これにより一部の情報が Google に送信されます（第5条）。表示する広告は、バナー広告、見るかどうかを選べるリワード インタースティシャル広告（特典がもらえる広告）、セクターをクリアしてアジトに戻ったときのインタースティシャル広告（全画面広告）の 3 種類です（第4条）。本アプリにアプリ内課金（有料の販売）はありません。アクセス解析・クラッシュ収集のサービスは使用していません。
 
 ## 2. 端末内にだけ保存する情報
 
@@ -30,7 +30,7 @@
 | インターネット通信（INTERNET・ACCESS_NETWORK_STATE）、広告 ID（AD_ID）、Android の広告向けの仕組み〔プライバシー サンドボックス〕（ACCESS_ADSERVICES_AD_ID・ACCESS_ADSERVICES_ATTRIBUTION・ACCESS_ADSERVICES_TOPICS）、裏側の処理（WAKE_LOCK・FOREGROUND_SERVICE） | 広告の表示・効果測定（INTERNET 以外は広告 SDK が加える権限） | 第5条のとおり Google に送信されます |
 | 振動（触覚フィードバック） | 敵に見つかったときに、端末を短く振動させる | 端末の外には送信しません（権限は使いません） |
 
-位置情報・カメラ・マイク・連絡先・写真などの権限は使用しません。BGM・効果音はアプリに同梱したものを再生します。
+位置情報・カメラ・マイク・連絡先・写真などの権限は使用しません。BGM・効果音はアプリに同梱したものを再生します。設定画面の「プライバシーポリシー」を押すと、本ページを端末のブラウザーで開きます。
 
 ## 4. 広告の種類
 
@@ -38,10 +38,11 @@
 - **特典がもらえる広告（リワード インタースティシャル広告）**: 次の 3 つの場面で、特典と、見ないで続ける方法を示したうえで表示します。見るかどうかは任意で、見なくてもゲームのすべての機能を利用できます。
   - **セーフエリアの補給**: ハートが減った状態でセーフエリアに入ったとき、無線で「広告を見るとハートが全回復」と持ちかけます。「見る」を選んだときだけ広告が始まり、「見ない」を選ぶと始まりません。特典はハートの全回復で、1 回の出撃に 1 回までです。
   - **倒れたときの復活**: ハートがなくなって倒れたとき、案内の画面を出します。「広告を見て復活」を選んだときだけ広告が始まり、その場で立ち上がってハートが全回復します。「回収してもらう（強制送還）」を選ぶと広告は始まらず、今までどおりアジトに戻ります。1 回の出撃に 1 回までです。
-  - **帰還時の応急パッチ**: 出撃からアジトに戻ったとき（帰還 3 回に 1 回まで。アプリを起動している間は、前の案内から 5 分以上あけます。倒れて戻ったときと、応急パッチをすでに持っているときは出しません）、案内の画面で、特典（次の出撃に応急パッチを 1 つ持っていける）と、5 秒後に広告が始まることを示します。「見ない」を押すと広告は始まりません。「今すぐ見る」を押すとすぐに始まり、どちらも押さないと 5 秒後に始まります。
+  - **帰還時の応急パッチ**: 出撃からアジトに戻ったとき（帰還 3 回に 1 回まで。下のセクタークリア時の広告を表示した帰還では出さず、あとの帰還に回します。アプリを起動している間は、前の案内・セクタークリア時の広告から 5 分以上あけます。倒れて戻ったときと、応急パッチをすでに持っているときは出しません）、案内の画面で、特典（次の出撃に応急パッチを 1 つ持っていける）と、5 秒後に広告が始まることを示します。「見ない」を押すと広告は始まりません。「今すぐ見る」を押すとすぐに始まり、どちらも押さないと 5 秒後に始まります。
 
   特典は、広告を最後まで見たと広告 SDK が知らせたときだけ受け取れます。広告の間、ゲームは止まります。もらえるのはゲームの中のものだけで、金銭や景品はありません。
-- 上記のほかの種類の広告（遊んでいる途中や画面の切り替わりで、案内なしに自動で出る全画面広告など）は表示しません。
+- **セクタークリア時の全画面広告（インタースティシャル広告）**: セクターのボスを倒したあと、結果の画面で「アジトへ戻る」を押したときに、アジトの画面に切り替わる前に表示します。特典はなく、広告の閉じるボタンで閉じるとアジトに戻ります。アプリを起動している間は、前の全画面広告（この広告と、上の特典がもらえる広告）から 5 分以上あけます。撤退したとき・倒れて戻ったとき・戻って物語の会話が流れるときは表示しません。
+- 上記のほかに広告は表示しません。出撃中（遊んでいる途中）に、案内なしで全画面広告が出ることはありません。
 
 ## 5. 広告配信のために外部へ送信される情報（外部送信）
 
@@ -107,7 +108,7 @@
 - Applies to: Android (Google Play)
 
 ## 1. Overview
-Scrap Ignition ("the App") is a top-down stealth action game with no accounts and no servers. It is a single-player game, and the game is handled only on your device; the operator does not collect any game content. The App shows ads through Google AdMob (Google LLC), which receives some information as described in Section 5. The App shows only two types of ads: banner ads and optional rewarded interstitial ads that give you an in-game reward (Section 4). The App has no in-app purchases. The App contains no analytics or crash-reporting SDKs.
+Scrap Ignition ("the App") is a top-down stealth action game with no accounts and no servers. It is a single-player game, and the game is handled only on your device; the operator does not collect any game content. The App shows ads through Google AdMob (Google LLC), which receives some information as described in Section 5. The App shows three types of ads: banner ads, optional rewarded interstitial ads that give you an in-game reward, and interstitial (full-screen) ads when you return to the hideout after clearing a sector (Section 4). The App has no in-app purchases. The App contains no analytics or crash-reporting SDKs.
 
 ## 2. Information stored only on your device
 - **Progress** (recipes you have learned, blueprint assignments, collectibles and parts you have picked up, bosses defeated, walls and shortcuts you have opened, the number of sorties and recoveries, conversations you have seen, etc.): to let you continue playing.
@@ -120,17 +121,18 @@ This data is stored in the App's private storage on your device and is not sent 
 - **Internet access and advertising** (INTERNET, ACCESS_NETWORK_STATE, the advertising ID permission AD_ID, the Android Privacy Sandbox permissions ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION and ACCESS_ADSERVICES_TOPICS, and WAKE_LOCK and FOREGROUND_SERVICE for background work; all but INTERNET are added by the ads SDK): used to show and measure ads (see Section 5).
 - **Vibration (haptic feedback)**: a short vibration when enemies spot you. Nothing is sent off the device, and no permission is used.
 
-The App does not use location, camera, microphone, contacts or photo permissions. Music and sound effects are bundled with the App.
+The App does not use location, camera, microphone, contacts or photo permissions. Music and sound effects are bundled with the App. Tapping "Privacy Policy" in Settings opens this page in your device's browser.
 
 ## 4. Types of ads
 - **Banner ads**: shown at the bottom of the hideout (the screen where you prepare for a sortie). They never appear during a sortie while you play.
 - **Ads that give you a reward (rewarded interstitial ads)**: offered in the three situations below, always showing the reward and how to continue without watching. Watching is optional; every feature of the game works without it.
   - **Supply in safe areas**: when you enter a safe area with lost hearts, the game offers over the radio to restore all your hearts if you watch an ad. The ad starts only if you choose "Watch"; choosing "No Thanks" starts nothing. Once per sortie.
   - **Revive when you fall**: when you run out of hearts, an offer screen appears. The ad starts only if you choose "Watch Ad & Revive", and you then get back up right there with all hearts restored. If you choose "Get Recovered (Emergency Extraction)", no ad starts and you return to the hideout as usual. Once per sortie.
-  - **First-aid patch on return**: when you return to the hideout from a sortie (at most once every three returns and, while the App stays open, at least five minutes after the previous offer; never after you return by falling, or while you already carry a patch), an offer screen shows the reward (one first-aid patch to take on your next sortie) and that the ad will start in 5 seconds. Tapping "No Thanks" starts nothing; tapping "Watch Now" starts the ad at once; if you tap neither, it starts after 5 seconds.
+  - **First-aid patch on return**: when you return to the hideout from a sortie (at most once every three returns; on a return that shows the sector-clear ad below, the offer is not shown and moves to a later return; while the App stays open, at least five minutes after the previous offer or sector-clear ad; never after you return by falling, or while you already carry a patch), an offer screen shows the reward (one first-aid patch to take on your next sortie) and that the ad will start in 5 seconds. Tapping "No Thanks" starts nothing; tapping "Watch Now" starts the ad at once; if you tap neither, it starts after 5 seconds.
 
   You get a reward only when the ads SDK reports that you watched the ad to the end. The game is paused while an ad is shown. Rewards exist only inside the game, with no money or prizes.
-- The App shows no other types of ads (such as full-screen ads that appear automatically without an offer during play or between screens).
+- **Full-screen ads after clearing a sector (interstitial ads)**: after you defeat a sector's boss, shown when you tap "Return to Hideout" on the results screen, before the hideout screen appears. They give no reward; closing one with the ad's close button takes you to the hideout. While the App stays open, they are shown at least five minutes after the previous full-screen ad (this ad or the reward ads above). They are not shown when you retreat, when you return by falling, or when a story conversation plays on your return.
+- The App shows no other ads. No full-screen ad appears without an offer while you play a sortie.
 
 ## 5. Information sent for advertising
 Google LLC (Google Mobile Ads SDK) may collect: the Android advertising ID, the app set ID, IP address (may be used to estimate approximate location), device information (model, OS, language), app information, ad impressions, clicks and whether an ad was watched to the end, and diagnostics such as crash data — for ad delivery, ad personalization, measurement, fraud prevention and service improvement.
