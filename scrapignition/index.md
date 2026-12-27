@@ -3,6 +3,7 @@
 [English](#english) ｜ [アプリ一覧に戻る](../)
 
 - 制定日: 2026年12月13日
+- 改定日: 2026年12月27日（端末内にだけ保存する設定の一覧に、「照準の速さ」と「通信を読み終えるまで止める」を追加。外部に送信する情報は変わりません）
 - 運営者: KOKOAPPS
 - お問い合わせ: kokoapps@outlook.jp
 - 対象: Android 版（Google Play）
@@ -19,7 +20,7 @@
 |---|---|
 | 進行状況（覚えたレシピ・ブループリントの割り当て・拾った収集品とパーツ・倒したボス・開けた壁や近道・出撃と回収の回数・見た会話など） | 続きから遊ぶため |
 | 出撃の途中セーブ（いるセクター・部屋・位置、ハート・弾・素材・トラップ、部屋の様子、その出撃の記録〔経過時間・倒した数など〕、その出撃で特典の広告を使ったかどうか、保存した日時） | 中断した出撃を再開するため |
-| 設定（表示する言語、カットインの表示、BGM・効果音の音量、セーフエリアで流す BGM） | アプリの動作 |
+| 設定（表示する言語、カットインの表示、BGM・効果音の音量、セーフエリアで流す BGM、照準の速さ、通信を読み終えるまで止めるかどうか） | アプリの動作 |
 
 データは端末内のアプリ専用領域に保存され、運営者に送信されません。アンインストールですべて削除されます。設定画面の「セーブデータを消す」でも、進行状況と途中セーブを消去できます（設定は残ります）。OS のバックアップ機能の対象になる場合があり、その取り扱いは各社の規約に従います。
 
@@ -103,6 +104,7 @@
 [All apps](../)
 
 - Effective date: December 13, 2026
+- Last updated: December 27, 2026 (added “Aim speed” and “Pause until comms are read” to the list of settings stored only on your device; the information sent outside the device has not changed)
 - Operator: KOKOAPPS
 - Contact: kokoapps@outlook.jp
 - Applies to: Android (Google Play)
@@ -113,7 +115,7 @@ Scrap Ignition ("the App") is a top-down stealth action game with no accounts an
 ## 2. Information stored only on your device
 - **Progress** (recipes you have learned, blueprint assignments, collectibles and parts you have picked up, bosses defeated, walls and shortcuts you have opened, the number of sorties and recoveries, conversations you have seen, etc.): to let you continue playing.
 - **Mid-sortie save** (your sector, room and position; hearts, ammo, materials and traps; the state of the rooms; records of that sortie such as elapsed time and enemies defeated; whether you used a reward ad in that sortie; and when it was saved): to let you resume an interrupted sortie.
-- **Settings** (display language, cut-ins, music and sound-effect volume, and the music played in safe areas): to run the App.
+- **Settings** (display language, cut-ins, music and sound-effect volume, the music played in safe areas, aim speed, and whether the game pauses until you finish reading radio messages): to run the App.
 
 This data is stored in the App's private storage on your device and is not sent to the operator. All data is removed when you uninstall the App. You can also erase your progress and mid-sortie save with "Delete Save Data" in Settings (your settings are kept). Data may be included in OS backups, governed by those providers' terms.
 
