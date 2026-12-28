@@ -3,6 +3,7 @@
 [English](#english) ｜ [アプリ一覧に戻る](../)
 
 - 制定日: 2026年12月25日
+- 改定日: 2026年12月28日（端末内にだけ保存する情報に、「自己ベストのスコア」と「操縦方法」を追加）
 - 運営者: KOKOAPPS
 - お問い合わせ: kokoapps@outlook.jp
 - 対象: Android 版（Google Play）
@@ -103,6 +104,7 @@
 [All apps](../)
 
 - Effective date: December 25, 2026
+- Last updated: December 28, 2026 (added your best scores and the steering method to the information stored only on your device)
 - Operator: KOKOAPPS
 - Contact: kokoapps@outlook.jp
 - Applies to: Android (Google Play)
