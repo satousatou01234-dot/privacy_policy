@@ -17,8 +17,8 @@
 
 | 情報 | 目的 |
 |---|---|
-| 進み具合（クリアしたステージ、ステージごとの最高ランク、プロローグとエンディングを見たかどうか） | 続きから遊ぶため、記録を表示するため |
-| 設定（表示する言語、操作の感度、上下操作の反転、水平線の固定、やさしいモード、音楽と効果音の音量、FPS の表示） | アプリの動作 |
+| 進み具合（クリアしたステージ、ステージごとの最高ランクと自己ベストのスコア、プロローグとエンディングを見たかどうか） | 続きから遊ぶため、記録を表示するため |
+| 設定（表示する言語、操縦方法、操作の感度、上下操作の反転、水平線の固定、やさしいモード、音楽と効果音の音量、FPS の表示） | アプリの動作 |
 | プレイの記録（遊んだ日時とステージ、結果・得点・撃墜数などの成績、画面の描画の速さ、端末の機種名・OS の種類・画像処理用チップ（GPU）の名前、遊んだときの設定〔操作の感度、上下操作の反転、水平線の固定、やさしいモード〕） | 動作の確認と不具合の調査のため（出撃が終わるたびに、端末内のファイルに書き込みます） |
 
 データは端末内のアプリ専用領域に保存され、運営者に送信されません。設定画面の「進行をリセット」を押すと、クリアしたステージと最高ランクなどの進み具合を消せます（設定とプレイの記録は残ります）。アンインストールするか、端末の設定で本アプリのデータを消去すると、すべて削除されます。Android の自動バックアップ（Google ドライブへの保存）の対象からは外しています。機種によっては、新しい端末へデータを直接移す機能を使ったときに、端末から端末へコピーされることがあります。
@@ -111,8 +111,8 @@
 This policy explains how user information is handled in SKY VECTOR ("the App"), a 3D shooting game in which you fly by tilting your phone. The App has no accounts and no servers. It is a single-player game, and the game is handled only on your device; the operator does not collect any game content. The App shows ads through Google AdMob (Google LLC), which receives some information as described in Section 5. The App shows two types of ads: interstitial (full-screen) ads when you clear a stage, and optional rewarded ads (videos that give you an in-game reward) (Section 4). The App has no in-app purchases. Apart from the ads SDK (Section 5), the App contains no analytics or crash-reporting services.
 
 ## 2. Information stored only on your device
-- **Progress** (the stages you have cleared, your best rank on each stage, and whether you have seen the prologue and the ending): to let you continue playing and to show your records.
-- **Settings** (display language, control sensitivity, inverted pitch, level horizon, easy mode, music and sound-effect volume, and the FPS display): to run the App.
+- **Progress** (the stages you have cleared, your best rank and best score on each stage, and whether you have seen the prologue and the ending): to let you continue playing and to show your records.
+- **Settings** (display language, steering method, control sensitivity, inverted pitch, level horizon, easy mode, music and sound-effect volume, and the FPS display): to run the App.
 - **Play logs** (the date, time and stage you played; results such as the outcome, score and number of enemies shot down; how fast the screen was drawn; your device's model name, type of OS and graphics chip (GPU) name; and the settings used, namely control sensitivity, inverted pitch, level horizon and easy mode): to check how the App runs and to look into problems. A file is written on your device each time a sortie ends.
 
 This data is stored in the App's private storage on your device and is not sent to the operator. "Reset progress" in Settings erases your progress, such as cleared stages and best ranks (settings and play logs remain). All of the data is removed when you uninstall the App or clear the App's data in your device settings. It is excluded from Android's automatic cloud backup (Google Drive). On some devices, it may still be copied directly from one device to another when you use a feature that transfers data to a new device.
