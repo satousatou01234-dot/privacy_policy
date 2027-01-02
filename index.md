@@ -16,6 +16,7 @@ Privacy policies for our apps on Google Play and the App Store.
 | SNOW VECTOR: BREAKOUT | Google AdMob（バナー広告・コースを飛ばすときとリプレイを見るときのリワード広告〔選んだときだけ〕・次のコースへ進むときのインタースティシャル広告 / banner ads, opt-in rewarded ads to skip a course or watch a replay, and interstitial ads before the next course） | [日本語・English](snowvector/) |
 | VELVET CHASE LINE | Google AdMob（失敗が続いたときの支援がもらえるリワード広告〔選んだときだけ〕・ステージをクリアしたあとのインタースティシャル広告 / opt-in rewarded ads for in-game support after repeated failures, and interstitial ads after clearing a stage） | [日本語・English](velvetchaseline/) |
 | SKY VECTOR | Google AdMob（撃墜されたときに続きから再開できるリワード広告〔選んだときだけ〕・ステージをクリアしたときのインタースティシャル広告 / opt-in rewarded ads to continue after being shot down, and interstitial ads after clearing a stage） | [日本語・English](skyvector/) |
+| Eazy Smartphone DJ | Google AdMob（バナー広告 / banner ads）。「みんなで聴く」を使ったときだけ、同じ Wi-Fi などの端末と直接通信 / Direct communication with devices on the same Wi-Fi only when Listen together is used | [日本語・English](eazysmartphonedj/) |
 
 いずれのアプリにも、現在アプリ内課金（有料の販売）はありません。 / None of the apps currently offers in-app purchases.
 
